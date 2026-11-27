@@ -1,10 +1,10 @@
 name: Auto-sync upstream
 
 on:
-  schedule:
-    # 每天 UTC 04:00（北京时间 12:00）自动同步上游
-    - cron: "0 4 * * *"
-  # 也可手动触发：仓库 Actions 页面 → Auto-sync upstream → Run workflow
+  # 上游 v1.0.0（2026-11-24）是破坏性重构：web/ → packages/workbench/ 插件体系，
+  # 删除了 fork 的 AI 配置 WebDAV 同步所依赖的旧文件，且不再兼容 v0.20.0 浏览器数据。
+  # 每日自动 merge 必然冲突报红；一旦合并成功会触发 :latest 重建，把不兼容版本推到线上。
+  # 因此暂停定时同步，改由人工评估后手动 Run workflow。
   workflow_dispatch:
 
 permissions:
