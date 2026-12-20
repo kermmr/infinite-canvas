@@ -1,4 +1,6 @@
 import { Check, Star } from "lucide-react";
+import { AnimatePresence, motion } from "motion/react";
+import { MOTION_EASE } from "@workbench/components/ui/react-bits";
 import { Input } from "@infinite-canvas/plugin-sdk/ui/input";
 import { Button } from "@infinite-canvas/plugin-sdk/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@infinite-canvas/plugin-sdk/ui/select";
@@ -116,6 +118,13 @@ export function ConfigPreferences() {
             <label htmlFor={`${sectionId}-focus`} className="text-sm">选中自动居中</label>
             <SettingsNetworkSwitch id={`${sectionId}-focus`} checked={config.autoFocusOnSelect} onCheckedChange={(checked) => updateConfig("autoFocusOnSelect", checked)} />
         </div>
+        <div className="settings-network generation-workspace-controls mb-6">
+            <div className="flex min-h-8 items-center justify-between gap-3">
+                <label htmlFor={`${sectionId}-thumbnails`} className="text-sm">生成图片缩略图</label>
+                <SettingsNetworkSwitch id={`${sectionId}-thumbnails`} checked={config.generateImageThumbnails} onCheckedChange={(checked) => updateConfig("generateImageThumbnails", checked)} aria-describedby={`${sectionId}-thumbnails-help`} />
+            </div>
+            <p id={`${sectionId}-thumbnails-help`} className="mt-1 text-sm leading-[22px] text-(--channel-tertiary)">开启后，新生成或导入的图片会额外生成缩略图以减轻画布渲染压力；关闭时直接渲染原图，仅影响之后新增的图片。</p>
+        </div>
         <div className="generation-workspace-controls">
             <label htmlFor={`${sectionId}-system-prompt`} className="mb-2 block w-fit text-sm leading-[22px]">系统提示词</label>
             <Textarea id={`${sectionId}-system-prompt`} rows={4} className="min-h-0" value={config.systemPrompt} placeholder="例如：你是一位擅长电影感写实摄影的视觉导演。" onChange={(event) => updateConfig("systemPrompt", event.target.value)} />
@@ -203,7 +212,7 @@ function OptionCategoryEditor({ label, options, defaultValue, namePlaceholder, v
                     disabled={option.enabled && enabled <= 1}
                     title={isDefault ? enabled <= 1 ? "当前默认（至少保留一个可选项）" : "当前默认，点击移除" : option.enabled ? enabled <= 1 ? "至少保留一个可选项" : "点击移除" : "点击添加"}
                     className={cn(
-                        "inline-flex h-7 items-center gap-1 rounded-full border px-2.5 text-xs transition disabled:cursor-not-allowed disabled:opacity-60",
+                        "inline-flex h-7 items-center gap-1 rounded-full border px-2.5 text-xs transition-all duration-150 active:scale-95 motion-reduce:active:scale-100 disabled:cursor-not-allowed disabled:opacity-60",
                         isDefault
                             ? "border-foreground bg-foreground text-background"
                             : option.enabled
@@ -217,11 +226,20 @@ function OptionCategoryEditor({ label, options, defaultValue, namePlaceholder, v
                 </button>;
             })}
         </div>
-        {adding ? <form className="mt-2 flex flex-wrap items-center gap-1.5" onSubmit={submit}>
-            <Input className="h-8 w-32" aria-label={`${label}选项名称`} placeholder={namePlaceholder} value={name} onChange={(event) => setName(event.target.value)} />
-            <Input className="h-8 w-32" aria-label={`${label}选项值`} placeholder={valuePlaceholder} value={value} onChange={(event) => setValue(event.target.value)} />
-            <Button type="submit" size="xs" disabled={!value.trim()}>添加</Button>
-        </form> : null}
+        <AnimatePresence initial={false}>
+            {adding ? <motion.form
+                initial={{ opacity: 0, height: 0, y: -4 }}
+                animate={{ opacity: 1, height: "auto", y: 0 }}
+                exit={{ opacity: 0, height: 0, y: -4 }}
+                transition={{ duration: 0.18, ease: MOTION_EASE }}
+                className="mt-2 flex flex-wrap items-center gap-1.5 overflow-hidden"
+                onSubmit={submit}
+            >
+                <Input className="h-8 w-32" aria-label={`${label}选项名称`} placeholder={namePlaceholder} value={name} onChange={(event) => setName(event.target.value)} />
+                <Input className="h-8 w-32" aria-label={`${label}选项值`} placeholder={valuePlaceholder} value={value} onChange={(event) => setValue(event.target.value)} />
+                <Button type="submit" size="xs" disabled={!value.trim()}>添加</Button>
+            </motion.form> : null}
+        </AnimatePresence>
     </div>;
 }
 
