@@ -42,18 +42,18 @@
   </tr>
   <tr>
     <td width="190" align="center">
-      <a href="https://modelgo.ai/?utm_source=infinite-canvas&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=infinite-canvas&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer"><img src="assets/modelgo.svg" width="163" alt="ModelGo"></a>
+      <a href="https://go.apimart.ai/gh-infinite-canvas" target="_blank" rel="noopener noreferrer"><img src="assets/apimart.png" width="163" alt="APIMart"></a>
     </td>
     <td>
-      <strong><a href="https://modelgo.ai/?utm_source=infinite-canvas&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=infinite-canvas&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">ModelGo</a>｜一个 API Key 调用多款 AI 模型</strong> 🎁 新用户充值最高赠 25 美金！🎨 GPT-Image-2、Nano Banana 3、Seedream 5.5 等图片模型可选，文生图、参考图改图都能做；🎬 Seedance 2.5、MiniMax H3 等视频模型，快速生成创意视频；💡 Seedream 5.0 Flash 文生图限时 $0.0105/张，$1 约出 95 张图；💰 Seedance 2.0 Mini 限时 3.2 折，720P 视频素材约 $0.02/秒；🧧 支持企业开票，支持微信、支付宝等支付方式。<strong>🔔 立即体验：<a href="https://modelgo.ai/?utm_source=infinite-canvas&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=infinite-canvas&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">ModelGo官网</a></strong>
+      感谢 <strong><a href="https://go.apimart.ai/gh-infinite-canvas" target="_blank" rel="noopener noreferrer">APIMart</a></strong> 赞助了本项目！<strong><a href="https://go.apimart.ai/gh-infinite-canvas" target="_blank" rel="noopener noreferrer">APIMart</a></strong> 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 <strong>$0.0085/张</strong>，<strong>1 美元</strong>可出图 <strong>115+ 张</strong>。Nano Banana 2 低至 <strong>$0.012/张</strong>，<strong>1 美元</strong>可出图 <strong>80+ 张</strong>，出图速度快且长期稳定。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过 <strong><a href="https://go.apimart.ai/gh-infinite-canvas" target="_blank" rel="noopener noreferrer">此注册链接</a></strong> 注册即可开用。
     </td>
   </tr>
   <tr>
     <td width="190" align="center">
-      <a href="https://go.apimart.ai/gh-infinite-canvas" target="_blank" rel="noopener noreferrer"><img src="assets/apimart.png" width="163" alt="APIMart"></a>
+      <a href="https://modelgo.ai/?utm_source=infinite-canvas&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=infinite-canvas&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer"><img src="assets/modelgo.svg" width="163" alt="ModelGo"></a>
     </td>
     <td>
-      感谢 <strong><a href="https://go.apimart.ai/gh-infinite-canvas" target="_blank" rel="noopener noreferrer">APIMart</a></strong> 赞助了本项目！<strong><a href="https://go.apimart.ai/gh-infinite-canvas" target="_blank" rel="noopener noreferrer">APIMart</a></strong> 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 <strong>$0.006/张</strong>，<strong>1 美元</strong>可出图 <strong>160+ 张</strong>。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过 <strong><a href="https://go.apimart.ai/gh-infinite-canvas" target="_blank" rel="noopener noreferrer">此注册链接</a></strong> 注册即可开用。
+      <strong><a href="https://modelgo.ai/?utm_source=infinite-canvas&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=infinite-canvas&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">ModelGo</a>｜一个 API Key 调用多款 AI 模型</strong> 🎁 新用户充值最高赠 25 美金！🎨 GPT-Image-2、Nano Banana 3、Seedream 5.5 等图片模型可选，文生图、参考图改图都能做；🎬 Seedance 2.5、MiniMax H3 等视频模型，快速生成创意视频；💡 Seedream 5.0 Flash 文生图限时 $0.0105/张，$1 约出 95 张图；💰 Seedance 2.0 Mini 限时 3.2 折，720P 视频素材约 $0.02/秒；🧧 支持企业开票，支持微信、支付宝等支付方式。<strong>🔔 立即体验：<a href="https://modelgo.ai/?utm_source=infinite-canvas&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=infinite-canvas&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">ModelGo官网</a></strong>
     </td>
   </tr>
   <tr>
@@ -118,6 +118,17 @@
       💡&nbsp;PackyCode 是一家稳定、高效的 API 中转服务商，提供 Claude Code、Codex、Gemini 等多种中转服务，让 AI 编程成为真正的生产力工具。
       ⚡&nbsp;稳定高效： 具备自动故障转移、智能路由和无限并发等多种功能，保障调用稳定可靠。
       🎁&nbsp;专属福利： 通过 <a href="https://www.packyapi.com/register?aff=34VV" target="_blank" rel="noopener noreferrer">专属链接</a> 注册，立即开始使用！
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center">
+      <a href="https://api.klong.lat" target="_blank" rel="noopener noreferrer"><img src="assets/klong.png" width="80" alt="Klong"></a>
+    </td>
+    <td>
+      <strong><a href="https://api.klong.lat" target="_blank" rel="noopener noreferrer">Klong</a></strong>｜AI API 中转服务
+      🎨&nbsp;图片生成：支持 GPT-Image 等主流图片模型，按量计费。
+      🎬&nbsp;视频创作：支持 Seedance 2.5、可灵 4.5、HappyWan 等视频模型，单 Key 通调，失败自动退费。
+      🎁&nbsp;专属福利：通过 <a href="https://api.klong.lat" target="_blank" rel="noopener noreferrer">专属链接</a> 注册即可使用。
     </td>
   </tr>
   <tr>
